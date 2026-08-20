@@ -1,0 +1,2 @@
+import React from 'react'; import {StyleSheet,TextInput} from 'react-native'; import {colors} from '@/theme/colors';
+export function TextQuestionInput({value,onChange,placeholder}:{value:string;onChange:(v:string)=>void;placeholder?:string}){return <TextInput style={s.input} value={value} onChangeText={onChange} placeholder={placeholder||'Type your answer'} placeholderTextColor={colors.textMuted} />}; const s=StyleSheet.create({input:{borderWidth:1,borderColor:colors.border,borderRadius:12,padding:15,fontSize:15,color:colors.text,backgroundColor:colors.white,minHeight:52}});
